@@ -1,0 +1,27 @@
+<section class="movie">
+  <div class="summary">
+
+    <h1 class="mb-3"><%= @movie.title %></h1>
+
+    <p>
+      <%= simple_format(@movie.description) %>
+    </p>
+
+    <table class="table table-sm mt-4">
+      <tbody>
+        <tr>
+          <th>Rating:</th>
+          <td><%= @movie.rating %></td>
+        </tr>
+        <tr>
+          <th>Released:</th>
+          <td><%= year_of(@movie) %></td>
+        </tr>
+        <tr>
+          <th>Total Gross:</th>
+          <td><%= total_gross(@movie) %></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
